@@ -1,0 +1,8 @@
+# GitHub dil çubuğu: Flutter'ın otomatik ürettiği platform klasörleri (C++, Swift, Kotlin)
+# projenin dili gibi sayılmasın; asıl kod Dart ve Python.
+android/** linguist-vendored
+ios/** linguist-vendored
+linux/** linguist-vendored
+macos/** linguist-vendored
+windows/** linguist-vendored
+web/** linguist-vendored

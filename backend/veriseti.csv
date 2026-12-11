@@ -1,0 +1,116 @@
+﻿soru;cevap
+Merhaba;Merhaba! SoruBotu'na hoş geldiniz! Bilgisayar bilimleriyle ilgili bir soru sorabilirsiniz.
+Selam;Selam! Bilgisayar bilimleriyle ilgili ne öğrenmek istersiniz?
+Nasılsın?;İyiyim, teşekkürler! Size bilgisayar bilimleri konusunda nasıl yardımcı olabilirim?
+Teşekkürler;Rica ederim! Başka bir sorunuz olursa buradayım.
+Görüşürüz;Görüşmek üzere! Yardıma ihtiyacın olursa yine buradayım.
+Bye;Görüşmek üzere! Yardıma ihtiyacın olursa yine buradayım.
+Bu botun amacı nedir?;Bu botun amacı bilgisayar bilimleriyle ilgilenen kişilere temel kavramlarda yardımcı olmaktır.
+Hangi konularda soru sorabilirim?;Algoritmalar, veri yapıları, programlama dilleri, işletim sistemleri, ağlar, veritabanları, yazılım mühendisliği ve yapay zekâ hakkında soru sorabilirsiniz.
+Bilgisayar Mühendisliği kaç yıldır?;Bilgisayar Mühendisliği lisans programı 4 yıldır. Hazırlık sınıfı varsa bu süre 5 yıl olur.
+Bilgisayar mühendisliği ile yazılım mühendisliği arasındaki fark nedir?;Bilgisayar mühendisliği donanım ve yazılımı birlikte ele alır. Yazılım mühendisliği ise yazılımın tasarım, geliştirme, test ve bakım süreçlerine odaklanır.
+Algoritma nedir?;Algoritma, belirli bir problemi çözmek için izlenen sonlu ve sıralı adımlar bütünüdür.
+Zaman karmaşıklığı nedir?;Zaman karmaşıklığı, bir algoritmanın çalışma süresinin girdi boyutuna göre nasıl arttığını gösterir ve genellikle Big-O gösterimiyle ifade edilir.
+Big O notasyonu nedir?;Big-O notasyonu, bir algoritmanın en kötü durumda girdi büyüdükçe ne kadar yavaşladığını gösteren üst sınır ifadesidir. Örneğin O(n) doğrusal, O(n²) karesel büyümeyi anlatır.
+Alan karmaşıklığı nedir?;Alan karmaşıklığı, bir algoritmanın çalışırken girdi boyutuna bağlı olarak ne kadar ek bellek kullandığını gösterir.
+Özyineleme nedir?;Özyineleme (recursion), bir fonksiyonun problemi küçülterek kendini çağırmasıdır. Sonsuz döngüye girmemek için mutlaka bir durma koşulu olmalıdır.
+Binary search nedir?;İkili arama (binary search), sıralı bir dizide ortadaki elemana bakıp aramayı her adımda yarıya indiren bir algoritmadır. Zaman karmaşıklığı O(log n)'dir.
+Doğrusal arama nedir?;Doğrusal arama (linear search), elemanları baştan sona tek tek kontrol eden arama yöntemidir. Zaman karmaşıklığı O(n)'dir.
+Bubble sort nedir?;Bubble sort, yan yana duran elemanları karşılaştırıp gerekirse yer değiştirerek sıralayan basit bir algoritmadır. Ortalama zaman karmaşıklığı O(n²)'dir.
+Selection sort nedir?;Selection sort, her adımda sıralanmamış kısımdaki en küçük elemanı bulup başa taşıyan bir sıralama algoritmasıdır. Zaman karmaşıklığı O(n²)'dir.
+Insertion sort nedir?;Insertion sort, elemanları tek tek alıp sıralı kısımdaki doğru yerine yerleştiren algoritmadır. Neredeyse sıralı verilerde hızlıdır, ortalama karmaşıklığı O(n²)'dir.
+Merge sort nedir?;Merge sort, diziyi ikiye bölüp her yarıyı ayrı sıralayan ve sonra birleştiren böl ve yönet algoritmasıdır. Zaman karmaşıklığı O(n log n)'dir.
+Quick sort nedir?;Quick sort, bir pivot eleman seçip küçükleri bir tarafa büyükleri diğer tarafa ayıran böl ve yönet algoritmasıdır. Ortalama O(n log n), en kötü durumda O(n²) sürer.
+Böl ve yönet nedir?;Böl ve yönet (divide and conquer), problemi küçük alt problemlere bölüp her birini çözen ve sonuçları birleştiren algoritma tasarım yöntemidir.
+Dinamik programlama nedir?;Dinamik programlama, tekrar eden alt problemlerin sonuçlarını saklayarak aynı hesabı tekrar yapmaktan kaçınan bir algoritma tasarım yöntemidir.
+Açgözlü algoritma nedir?;Açgözlü (greedy) algoritma, her adımda o an en iyi görünen seçimi yapar. Her problemde en iyi genel sonucu garanti etmez.
+Veri yapıları nelerdir?;Temel veri yapıları arasında dizi, bağlı liste, yığın, kuyruk, hash tablosu, ağaç ve graf yer alır.
+Dizi nedir?;Dizi (array), aynı türden elemanları bellekte art arda saklayan veri yapısıdır. Elemana indeksle O(1) sürede erişilir.
+Bağlı liste nedir?;Bağlı liste (linked list), her düğümün veriyi ve bir sonraki düğümün adresini tuttuğu veri yapısıdır. Ekleme ve silme kolaydır ama indeksle erişim O(n) sürer.
+Yığın (stack) nedir?;Yığın (stack), son giren ilk çıkar (LIFO) mantığıyla çalışan bir veri yapısıdır. Temel işlemleri push ve pop'tur.
+Kuyruk (queue) nedir?;Kuyruk (queue), ilk giren ilk çıkar (FIFO) mantığıyla çalışan bir veri yapısıdır. Temel işlemleri enqueue ve dequeue'dur.
+Hash tablosu nedir?;Hash tablosu, anahtarları bir hash fonksiyonuyla indekse çevirerek ortalama O(1) sürede ekleme ve arama yapan veri yapısıdır.
+Ağaç veri yapısı nedir?;Ağaç, bir kök düğümden başlayıp dallanan, döngü içermeyen hiyerarşik bir veri yapısıdır.
+İkili arama ağacı nedir?;İkili arama ağacında (BST) her düğümün solundaki değerler küçük, sağındaki değerler büyüktür. Dengeli olduğunda arama O(log n) sürer.
+Heap nedir?;Heap, en büyük (max-heap) ya da en küçük (min-heap) elemanın her zaman kökte durduğu ağaç tabanlı bir veri yapısıdır. Öncelik kuyruklarında kullanılır.
+Graf nedir?;Graf, düğümler (köşeler) ve onları bağlayan kenarlardan oluşan veri yapısıdır. Yol haritaları ve sosyal ağlar graf ile modellenir.
+BFS nedir?;Genişlik öncelikli arama (BFS), bir graftaki düğümleri başlangıca olan uzaklığa göre katman katman gezen algoritmadır. Kuyruk kullanır.
+DFS nedir?;Derinlik öncelikli arama (DFS), bir yoldan gidebildiği kadar derine inip sonra geri dönen graf gezinme algoritmasıdır. Yığın ya da özyineleme kullanır.
+Dijkstra algoritması nedir?;Dijkstra algoritması, kenar ağırlıkları negatif olmayan bir grafta bir düğümden diğer tüm düğümlere en kısa yolları bulur.
+Programlama dili nedir?;Programlama dili, bilgisayara ne yapacağını anlatmak için kullanılan kurallı bir dildir.
+Derleyici nedir?;Derleyici (compiler), kaynak kodun tamamını çalıştırmadan önce makine koduna ya da ara koda çeviren programdır.
+Yorumlayıcı nedir?;Yorumlayıcı (interpreter), kaynak kodu satır satır okuyup doğrudan çalıştıran programdır.
+Python nedir?;Python, okunabilir sözdizimiyle bilinen, veri bilimi, web ve otomasyonda yaygın kullanılan genel amaçlı bir programlama dilidir.
+Java nedir?;Java, kodu JVM (Java Sanal Makinesi) üzerinde çalışan, nesne yönelimli ve platformdan bağımsız bir programlama dilidir.
+C dili nedir?;C, donanıma yakın çalışan, işletim sistemleri ve gömülü sistemlerde yaygın kullanılan prosedürel bir programlama dilidir.
+C++ nedir?;C++, C dilini nesne yönelimli programlama ve şablonlarla genişleten, performans gerektiren uygulamalarda kullanılan bir dildir.
+JavaScript nedir?;JavaScript, web sayfalarına etkileşim kazandıran ve Node.js ile sunucu tarafında da çalışabilen bir programlama dilidir.
+Dart nedir?;Dart, Google tarafından geliştirilen ve Flutter ile mobil, web ve masaüstü uygulamaları yazmak için kullanılan bir programlama dilidir.
+Flutter nedir?;Flutter, tek bir kod tabanından Android, iOS, web ve masaüstü uygulamaları geliştirmeyi sağlayan Google'ın arayüz çatısıdır.
+Değişken nedir?;Değişken, programda bir değeri saklamak için kullanılan ve adı olan bellek alanıdır.
+Veri tipi nedir?;Veri tipi, bir değişkenin hangi tür değer tutabileceğini belirtir. Örneğin tam sayı, ondalıklı sayı, metin ve mantıksal değer.
+Fonksiyon nedir?;Fonksiyon, belirli bir işi yapan, adı olan ve tekrar tekrar çağrılabilen kod bloğudur.
+Döngü nedir?;Döngü, bir kod bloğunu belirli bir koşul sağlandığı sürece tekrar çalıştıran yapıdır. En yaygın türleri for ve while döngüleridir.
+OOP nedir?;Nesne yönelimli programlama (OOP), yazılımı veri ve davranışı bir arada tutan nesneler üzerinden modelleme yöntemidir.
+Sınıf ve nesne nedir?;Sınıf bir şablondur, nesne ise o şablondan oluşturulan somut örnektir. Örneğin Araba bir sınıf, kırmızı arabam bir nesnedir.
+Kapsülleme nedir?;Kapsülleme (encapsulation), bir nesnenin verisini dışarıdan doğrudan erişime kapatıp sadece belirlenen metotlarla erişilmesini sağlamaktır.
+Kalıtım nedir?;Kalıtım (inheritance), bir sınıfın başka bir sınıfın özelliklerini ve metotlarını devralmasıdır.
+Çok biçimlilik nedir?;Çok biçimlilik (polymorphism), aynı arayüzün farklı sınıflarda farklı davranışlar göstermesidir.
+Soyutlama nedir?;Soyutlama (abstraction), gereksiz ayrıntıları gizleyip sadece önemli özellikleri öne çıkarmaktır.
+Arayüz (interface) nedir?;Arayüz, bir sınıfın hangi metotları sağlaması gerektiğini tanımlayan ama nasıl yapılacağını söylemeyen bir sözleşmedir.
+İşletim sistemi nedir?;İşletim sistemi, donanım kaynaklarını yöneten ve uygulamalara hizmet veren temel yazılımdır. Windows, Linux ve macOS örnektir.
+Süreç ve iş parçacığı arasındaki fark nedir?;Süreç (process) kendi bellek alanı olan çalışan bir programdır. İş parçacığı (thread) bir süreç içinde çalışan ve belleği diğer iş parçacıklarıyla paylaşan daha küçük birimdir.
+Kilitlenme (deadlock) nedir?;Kilitlenme, iki veya daha fazla sürecin birbirinin elindeki kaynağı beklemesi yüzünden hiçbirinin ilerleyemediği durumdur.
+Sanal bellek nedir?;Sanal bellek, diskin bir bölümünü RAM'in uzantısı gibi kullanarak programlara fiziksel bellekten daha büyük bir adres alanı sunan tekniktir.
+CPU zamanlama nedir?;CPU zamanlama, işletim sisteminin hangi sürecin ne zaman ve ne kadar süre işlemciyi kullanacağına karar vermesidir. Round Robin ve FCFS yaygın yöntemlerdir.
+Bellek yönetimi nedir?;Bellek yönetimi, işletim sisteminin RAM'i süreçlere ayırması, geri alması ve süreçlerin birbirinin belleğine erişmesini engellemesidir.
+RAM ve ROM arasındaki fark nedir?;RAM geçici bellektir ve elektrik kesilince silinir. ROM kalıcı bellektir ve genellikle açılış yazılımını saklar.
+CPU nedir?;CPU (merkezi işlem birimi), komutları çalıştıran ve hesaplamaları yapan bilgisayarın ana işlemcisidir.
+GPU nedir?;GPU (grafik işlem birimi), çok sayıda basit işlemi aynı anda yapabilen işlemcidir. Grafik ve derin öğrenme hesaplamalarında kullanılır.
+Bit ve bayt nedir?;Bit, 0 ya da 1 değerini alan en küçük veri birimidir. Bir bayt 8 bitten oluşur.
+İkilik sayı sistemi nedir?;İkilik (binary) sistem yalnızca 0 ve 1 rakamlarını kullanan 2 tabanlı sayı sistemidir. Bilgisayarlar veriyi bu sistemle işler.
+Bilgisayar ağı nedir?;Bilgisayar ağı, cihazların veri paylaşmak için kablolu ya da kablosuz olarak birbirine bağlanmasıdır.
+IP adresi nedir?;IP adresi, bir ağdaki her cihazı tanımlayan ve verinin doğru cihaza ulaşmasını sağlayan adrestir.
+TCP nedir?;TCP, verinin eksiksiz ve sıralı ulaşmasını garanti eden, bağlantı tabanlı bir iletişim protokolüdür.
+UDP nedir?;UDP, bağlantı kurmadan hızlı veri gönderen ama teslimatı garanti etmeyen bir protokoldür. Canlı yayın ve oyunlarda kullanılır.
+TCP ile UDP arasındaki fark nedir?;TCP bağlantı kurar ve verinin eksiksiz, sıralı ulaşmasını garanti eder ama daha yavaştır. UDP bağlantı kurmaz, daha hızlıdır ama teslimatı garanti etmez. Dosya transferinde TCP, canlı yayın ve oyunlarda UDP tercih edilir.
+HTTP nedir?;HTTP, web tarayıcıları ile sunucular arasında veri alışverişini sağlayan protokoldür.
+HTTPS nedir?;HTTPS, HTTP'nin TLS ile şifrelenmiş halidir. Aradaki verinin okunmasını ve değiştirilmesini engeller.
+DNS nedir?;DNS, alan adlarını (ör. google.com) IP adreslerine çeviren internetin adres defteridir.
+OSI modeli nedir?;OSI modeli, ağ iletişimini fiziksel katmandan uygulama katmanına kadar 7 katmanda açıklayan kavramsal bir modeldir.
+Router nedir?;Router (yönlendirici), farklı ağlar arasında veri paketlerini doğru hedefe yönlendiren cihazdır.
+API nedir?;API, iki yazılımın birbiriyle nasıl iletişim kuracağını tanımlayan arayüzdür. Bu bot da sorularınızı bir REST API'ye göndererek cevaplıyor.
+REST API nedir?;REST API, kaynaklara URL'ler üzerinden HTTP metotlarıyla (GET, POST, PUT, DELETE) erişen web servis tasarım biçimidir.
+JSON nedir?;JSON, anahtar-değer çiftleriyle veri taşıyan, insanların da okuyabildiği hafif bir veri formatıdır.
+Veritabanı nedir?;Veritabanı, verilerin düzenli şekilde saklandığı, sorgulandığı ve yönetildiği sistemdir.
+SQL nedir?;SQL, ilişkisel veritabanlarında veri sorgulamak, eklemek, güncellemek ve silmek için kullanılan dildir.
+İlişkisel veritabanı nedir?;İlişkisel veritabanı, veriyi satır ve sütunlardan oluşan tablolarda saklayan ve tabloları anahtarlarla ilişkilendiren veritabanıdır. MySQL ve PostgreSQL örnektir.
+NoSQL nedir?;NoSQL, veriyi tablo yerine belge, anahtar-değer ya da graf gibi esnek yapılarda saklayan veritabanlarının genel adıdır. MongoDB örnektir.
+Birincil anahtar nedir?;Birincil anahtar (primary key), bir tablodaki her satırı benzersiz şekilde tanımlayan sütundur.
+Yabancı anahtar nedir?;Yabancı anahtar (foreign key), bir tablodaki sütunun başka bir tablonun birincil anahtarına bağlanarak iki tabloyu ilişkilendirmesidir.
+Normalizasyon nedir?;Normalizasyon, veritabanı tablolarını tekrar eden veriyi azaltacak ve tutarlılığı artıracak şekilde düzenleme işlemidir.
+SQL JOIN nedir?;JOIN, iki veya daha fazla tabloyu ortak bir sütun üzerinden birleştirerek sorgulamayı sağlar. INNER, LEFT ve RIGHT JOIN yaygın türlerdir.
+Yazılım geliştirme yaşam döngüsü nedir?;Yazılım geliştirme yaşam döngüsü, bir yazılımın planlama, analiz, tasarım, geliştirme, test, dağıtım ve bakım aşamalarıdır.
+Agile nedir?;Agile (çevik), yazılımı kısa aralıklarla küçük parçalar halinde geliştiren ve geri bildirime göre yön değiştiren yaklaşımdır.
+Scrum nedir?;Scrum, işi sprint adı verilen 1-4 haftalık dönemlere bölen çevik bir yöntemdir. Product Owner, Scrum Master ve geliştirme ekibi rollerinden oluşur.
+Git nedir?;Git, kod değişikliklerini kaydeden ve birden fazla kişinin aynı proje üzerinde çalışmasını sağlayan sürüm kontrol sistemidir.
+GitHub nedir?;GitHub, Git repolarını internette barındıran ve ekip çalışması için pull request, issue gibi araçlar sunan platformdur.
+Birim testi nedir?;Birim testi (unit test), kodun en küçük parçalarının (ör. bir fonksiyonun) doğru çalıştığını otomatik olarak kontrol eden testtir.
+Hata ayıklama nedir?;Hata ayıklama (debugging), programdaki hataların nedenini bulup düzeltme sürecidir.
+Yapay zekâ nedir?;Yapay zekâ, bilgisayarların öğrenme, akıl yürütme ve karar verme gibi insan zekâsı gerektiren görevleri yapmasını amaçlayan bilim dalıdır.
+Makine öğrenmesi nedir?;Makine öğrenmesi, bilgisayarların açıkça programlanmadan veriden örüntü öğrenmesini sağlayan yapay zekâ alt dalıdır.
+Derin öğrenme nedir?;Derin öğrenme, çok katmanlı yapay sinir ağlarıyla karmaşık örüntüleri öğrenen makine öğrenmesi yöntemidir.
+Yapay sinir ağı nedir?;Yapay sinir ağı, birbirine bağlı yapay nöron katmanlarından oluşan ve ağırlıklarını veriden öğrenen bir modeldir.
+Denetimli öğrenme nedir?;Denetimli öğrenmede model, doğru cevapları (etiketleri) bilinen örneklerle eğitilir. Sınıflandırma ve regresyon örnektir.
+Denetimsiz öğrenme nedir?;Denetimsiz öğrenmede veriler etiketsizdir ve model verideki gruplanmaları ya da yapıyı kendisi bulur. Kümeleme örnektir.
+Aşırı öğrenme nedir?;Aşırı öğrenme (overfitting), modelin eğitim verisini ezberleyip yeni veride kötü sonuç vermesidir.
+Doğal dil işleme nedir?;Doğal dil işleme (NLP), bilgisayarların insan dilini anlaması ve üretmesi üzerine çalışan yapay zekâ alanıdır. Bu bot da basit NLP teknikleri kullanır.
+TF-IDF nedir?;TF-IDF, bir kelimenin bir metinde ne kadar sık geçtiğini ve tüm metinlerde ne kadar nadir olduğunu birlikte ölçen ağırlıklandırma yöntemidir. Bu bot soruları eşleştirmek için TF-IDF kullanır.
+Bu bot nasıl çalışıyor?;Sorunuz küçük harfe çevrilir, noktalama ve dolgu kelimeler temizlenir, TF-IDF vektörüne dönüştürülür ve veri setindeki en benzer soru cosine benzerliğiyle bulunur.
+Siber güvenlik nedir?;Siber güvenlik, bilgisayarları, ağları ve verileri yetkisiz erişime, saldırılara ve hasara karşı koruma çalışmalarıdır.
+Şifreleme nedir?;Şifreleme, veriyi yalnızca doğru anahtara sahip kişilerin okuyabileceği bir biçime dönüştürme işlemidir.
+Simetrik ve asimetrik şifreleme arasındaki fark nedir?;Simetrik şifrelemede şifreleme ve çözme için aynı anahtar kullanılır (ör. AES). Asimetrik şifrelemede açık ve gizli olmak üzere iki farklı anahtar kullanılır (ör. RSA).
+Hash fonksiyonu nedir?;Hash fonksiyonu, herhangi bir veriyi sabit uzunlukta bir değere dönüştüren tek yönlü fonksiyondur. Şifreler veritabanında hash olarak saklanır.
+SQL enjeksiyonu nedir?;SQL enjeksiyonu, kullanıcı girdisinin kontrol edilmeden SQL sorgusuna eklenmesiyle saldırganın veritabanında istediği sorguyu çalıştırmasıdır. Parametreli sorgularla önlenir.
+Bulut bilişim nedir?;Bulut bilişim, sunucu, depolama ve yazılım gibi kaynakların internet üzerinden kiralanarak kullanılmasıdır. AWS, Azure ve Google Cloud örnektir.
+Front-end ve back-end nedir?;Front-end kullanıcının gördüğü arayüz kısmıdır. Back-end ise sunucuda çalışan, veriyi işleyen ve saklayan kısımdır. Bu botta Flutter front-end, Flask back-end'dir.
